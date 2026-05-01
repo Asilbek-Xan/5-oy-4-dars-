@@ -52,4 +52,6 @@ document.querySelector('.filter-select').addEventListener('change', (e) => {
     return matchRegion && matchName;
   });
   renderCards(filtered);
+
+  
 });
